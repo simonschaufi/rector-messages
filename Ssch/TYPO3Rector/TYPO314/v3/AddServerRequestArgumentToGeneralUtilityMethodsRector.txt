@@ -1,0 +1,1 @@
+Pass the PSR-7 request as second argument to `GeneralUtility::isOnCurrentHost()`, `GeneralUtility::sanitizeLocalUrl()` and `GeneralUtility::locationHeaderUrl()`
